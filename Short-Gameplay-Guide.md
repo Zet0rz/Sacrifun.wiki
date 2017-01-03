@@ -16,6 +16,8 @@ _Kill Runners. If you can kill the last one before the second-to-last fully conv
 
 _Dead Runners. Can not directly interact with other players, but can bodyblock them or use props. Can be killed but will rebuild shortly after._
 
+The game ends when only 1 Runner is left alive. This however only updates when a player has finished converting to Skeleton, so if the Killer manages to kill the last person within that time, there are no winners.
+
 # The Mechanics
 ![](http://i.imgur.com/eLbPNmb.png)
 - **Sensing**
