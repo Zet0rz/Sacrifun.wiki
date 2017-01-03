@@ -24,7 +24,7 @@ This ability will when triggered highlight all other Runners to you, but at the 
 
 ![](https://fat.gfycat.com/IncredibleTatteredArcticfox.gif)
 
-![]()
+![](https://giant.gfycat.com/IdleSeveralCurlew.gif)
 - **Health Stealing**
 
 When holding Shift and Alt, running close to another Runner will attempt to steal health from him. If he has more health than you, it is successful. If not, _he_ will steal from _you_. If you are being chased by the killer and have taken a hit, use this ability to equalize you and another Runner's health and make him an easier target for the killer by using your abilities.
