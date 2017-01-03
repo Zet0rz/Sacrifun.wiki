@@ -22,6 +22,8 @@ _Dead Runners. Can not directly interact with other players, but can bodyblock t
 
 This ability will when triggered highlight all other Runners to you, but at the cost of highlighting yourself to the killer. It can't be turned off and will always trigger once every 60 seconds; however holding Shift and Alt you can speed up the ability to trigger once every 3 seconds. **This ability is very useful when running from the killer, as you can see where other Runners are so you can get to them**.
 
+![](https://fat.gfycat.com/IncredibleTatteredArcticfox.gif)
+
 ![]()
 - **Health Stealing**
 
