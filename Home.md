@@ -42,6 +42,8 @@ If you are closest to another player getting converted to a Skeleton, you are cr
 
 ![](https://thumbs.gfycat.com/PlainBothCrow-size_restricted.gif)
 
+***
+
 - **Movement**
 
 If you are hit as a Runner, you will get a short duration of increased run speed. When you swing your crowbar as a killer, you will get a short slowdown. If you hit a player, the time of this is increased. The Killer is able to double-jump to counter players climbing on props.
