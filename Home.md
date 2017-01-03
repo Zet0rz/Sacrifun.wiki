@@ -67,32 +67,32 @@ If you open/close a door while sprinting, you will instead slam it open/shut ins
 ![](http://i.imgur.com/g3qQQbX.png)
 - **Push**
 
-Pushes the player or prop in front of you. Does not work on the killer. Skeletons cannot push Runners or other Skeletons, only props. Used by pressing LMB.
+Pushes the player or prop in front of you. Does not work on the killer. Skeletons cannot push Runners or other Skeletons, only props. Used by pressing **LMB**.
 
 ![](http://i.imgur.com/keFo8ZJ.png)
 - **Grab**
 
-Grabs the prop and holds it in front of you until you let go. The killer can also grab props, but is significantly slowed down when carrying it. Used by holding RMB.
+Grabs the prop and holds it in front of you until you let go. The killer can also grab props, but is significantly slowed down when carrying it. Used by holding **RMB**.
 
 ![](http://i.imgur.com/oFTZuGe.png)
 - **Tackle**
 
-Performs a tackle. If you hit a player, that player is stunned shortly. If you hit a Skeleton, that skeleton crumbles into a pile of bones and rebuilds shortly after. Tackling glass or func_breakables will break them. The Killer cannot be stunned. Used by pressing Shift+LMB.
+Performs a tackle. If you hit a player, that player is stunned shortly. If you hit a Skeleton, that skeleton crumbles into a pile of bones and rebuilds shortly after. Tackling glass or func_breakables will break them. The Killer cannot be stunned. Used by pressing **Shift+LMB**.
 
 ![](http://i.imgur.com/Q5F5zlu.png)
 - **Quickgrab**
 
-Quickly grabs a prop or player in front of you for 0.5 seconds. During this time, you are nocollided with the player or prop. Grabbing players can be used to get around them or throw them closer to the killer. Skeletons cannot quickgrab players. The Killer cannot be grabbed. Used by holding Shift+RMB.
+Quickly grabs a prop or player in front of you for 0.5 seconds. During this time, you are nocollided with the player or prop. Grabbing players can be used to get around them or throw them closer to the killer. Skeletons cannot quickgrab players. The Killer cannot be grabbed. Used by holding **Shift+RMB**.
 
 ![](http://i.imgur.com/hJkYTm6.png)
 - **Flashlight Blind**
 
-Focuses your flashlight at your crosshairs in attempt to blind another player. The target will gradually become blinded if you hit the head and he's looking in your direction from a max range of 600. The Killer cannot be blinded. Used by holding Alt+LMB.
+Focuses your flashlight at your crosshairs in attempt to blind another player. The target will gradually become blinded if you hit the head and he's looking in your direction from a max range of 600. The Killer cannot be blinded. Used by holding **Alt+LMB**.
 
 ![](http://i.imgur.com/xjVoIvZ.png)
 - **Healing**
 
-Bandages yourself to start recovering health. After 2 seconds of holding this, you will start to gain health. Any damage taken during this will cancel the healing. This makes loud noises. If stunned when healing, you will emit a loud scream. Used by holding Alt+RMB.
+Bandages yourself to start recovering health. After 2 seconds of holding this, you will start to gain health. Any damage taken during this will cancel the healing. This makes loud noises. If stunned when healing, you will emit a loud scream. Used by holding **Alt+RMB**.
 
 ***
 
