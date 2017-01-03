@@ -42,13 +42,17 @@ If you are closest to another player getting converted to a Skeleton, you are cr
 
 ![](https://thumbs.gfycat.com/PlainBothCrow-size_restricted.gif)
 
-- **Speed Modifiers**
+- **Movement**
 
-If you are hit as a Runner, you will get a short duration of increased run speed. When you swing your crowbar as a killer, you will get a short slowdown. If you hit a player, the time of this is increased.
+If you are hit as a Runner, you will get a short duration of increased run speed. When you swing your crowbar as a killer, you will get a short slowdown. If you hit a player, the time of this is increased. The Killer is able to double-jump to counter players climbing on props.
 
 - **Spawning**
 
 Suiciding as a Runner will convert you to a skeleton. Suiciding as a Skeleton will drop you into a pile of bones and rebuild shortly after at that position. Suiciding as a Skeleton while a pile of bones will respawn you at a normal spawnpoint and rebuild shortly after. The Killer can freely suicide and spawn as he wishes.
+
+- **Props**
+
+During the Blindphase, all Runners will get a random large prop they can spawn with MMB. Place these in places you might think you'll need them, as you can throw them in front of players who are being chased, or throw them behind you mid-chase to slow the killer down.
 
 ***
 
