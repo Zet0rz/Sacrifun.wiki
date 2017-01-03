@@ -91,3 +91,9 @@ Bandages yourself to start recovering health. After 2 seconds of holding this, y
 The icon in the red box shows your role. If you are an injured (die from 1 more hit) Runner, this will be shown. The red bar is your health. The blue icon indicates when your next Sense Ping will occur. The green bar indicates how much time you have left in your current Clone. The number indicates how many clones you have.
 
 The right side of the HUD shows your abilities and what buttons to press to use them. They update as you hold either Shift or Alt.
+
+***
+
+# TL;DR
+
+As a Runner, survive by getting others killed! If you get found and chased, use Sensing by holding Shift and Alt to find other survivors and run to them! Attempt to steal some health from them, then make them an easier target by using abilities such as tackle, grabs, or bodyblocks! If you die, you become a Skeleton and can take revenge on whoever got you killed! As a Killer, find and kill all the Survivors! Last Runner alive wins if he survives until the second-to-last has fully converted to Skeleton!
