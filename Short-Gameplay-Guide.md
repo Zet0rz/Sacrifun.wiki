@@ -54,6 +54,10 @@ Suiciding as a Runner will convert you to a skeleton. Suiciding as a Skeleton wi
 
 During the Blindphase, all Runners will get a random large prop they can spawn with MMB. Place these in places you might think you'll need them, as you can throw them in front of players who are being chased, or throw them behind you mid-chase to slow the killer down.
 
+- **Doors**
+
+If you open/close a door while sprinting, you will instead slam it open/shut instead which goes a lot faster. Doing this will also prevent the door from being used again the next 1 second. This can be used to slam the door shut on another Runner or the Killer. 
+
 ***
 
 # The Abilities
