@@ -36,7 +36,7 @@ When holding Shift and Alt, running close to another Runner will attempt to stea
 
 If you are closest to another player getting converted to a Skeleton, you are credited his death and are rewarded with a Clone. These can be used to run around controlling a fake you without the risk of damage. Being hit as the fake you will revert you back to yourself and you lose the clone. If the real you takes damage, you will be damaged. You can toggle clones with MMB.
 
-![](https://giant.gfycat.com/PlainBothCrow.gif)
+![](https://thumbs.gfycat.com/PlainBothCrow-size_restricted.gif)
 
 - **Speed Modifiers**
 
