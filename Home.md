@@ -1,0 +1,69 @@
+Sacrifun can, while seeming simple, be a bit complicated in how to properly play it. This page is here to give a short introduction to the different roles, and their abilities. It is meant to be as short as possible.
+
+_**TL;DR at the bottom**_
+
+### The Roles
+The game has 3 roles:
+- Runners
+
+_Survive by getting other Runners killed instead of yourself._
+
+- Killer
+
+_Kill Runners. If you can kill the last one before the second-to-last fully converts to a skeleton, there will be no winning Runners._
+
+- Skeletons
+
+_Dead Runners. Can not directly interact with other players, but can bodyblock them or use props. Can be killed but will rebuild shortly after._
+
+### The Mechanics
+![](http://i.imgur.com/eLbPNmb.png)
+- **Sensing**
+
+This ability will when triggered highlight all other Runners to you, but at the cost of highlighting yourself to the killer. It can't be turned off and will always trigger once every 60 seconds; however holding Shift and Alt you can speed up the ability to trigger once every 3 seconds. **This ability is very useful when running from the killer, as you can see where other Runners are so you can get to them**.
+
+![]()
+- **Health Stealing**
+
+When holding Shift and Alt, running close to another Runner will attempt to steal health from him. If he has more health than you, it is successful. If not, _he_ will steal from _you_. If you are being chased by the killer and have taken a hit, use this ability to equalize you and another Runner's health and make him an easier target for the killer by using your abilities.
+
+- **Speed Modifiers**
+
+If you are hit as a Runner, you will get a short duration of increased run speed. When you swing your crowbar as a killer, you will get a short slowdown. If you hit a player, the time of this is increased.
+
+- **Spawning**
+
+Suiciding as a Runner will convert you to a skeleton. Suiciding as a Skeleton will drop you into a pile of bones and rebuild shortly after at that position. Suiciding as a Skeleton while a pile of bones will respawn you at a normal spawnpoint and rebuild shortly after. The Killer can freely suicide and spawn as he wishes.
+
+
+### The Abilities
+
+![](http://i.imgur.com/g3qQQbX.png)
+- **Push**
+
+Pushes the player or prop in front of you. Does not work on the killer. Skeletons cannot push Runners or other Skeletons, only props. Used by pressing LMB.
+
+![](http://i.imgur.com/keFo8ZJ.png)
+- **Grab**
+
+Grabs the prop and holds it in front of you until you let go. The killer can also grab props, but is significantly slowed down when carrying it. Used by holding RMB.
+
+![](http://i.imgur.com/oFTZuGe.png)
+- **Tackle**
+
+Performs a tackle. If you hit a player, that player is stunned shortly. If you hit a Skeleton, that skeleton crumbles into a pile of bones and rebuilds shortly after. Tackling glass or func_breakables will break them. The Killer cannot be stunned. Used by pressing Shift+LMB.
+
+![](http://i.imgur.com/Q5F5zlu.png)
+- **Quickgrab**
+
+Quickly grabs a prop or player in front of you for 0.5 seconds. During this time, you are nocollided with the player or prop. Grabbing players can be used to get around them or throw them closer to the killer. Skeletons cannot quickgrab players. The Killer cannot be grabbed. Used by holding Shift+RMB.
+
+![](http://i.imgur.com/hJkYTm6.png)
+- **Flashlight Blind**
+
+Focuses your flashlight at your crosshairs in attempt to blind another player. The target will gradually become blinded if you hit the head and he's looking in your direction from a max range of 600. The Killer cannot be blinded. Used by holding Alt+LMB.
+
+![](http://i.imgur.com/xjVoIvZ.png)
+- **Healing**
+
+Bandages yourself to start recovering health. After 2 seconds of holding this, you will start to gain health. Any damage taken during this will cancel the healing. This makes loud noises. If stunned when healing, you will emit a loud scream. Used by holding Alt+RMB.
