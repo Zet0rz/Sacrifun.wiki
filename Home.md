@@ -32,6 +32,12 @@ When holding Shift and Alt, running close to another Runner will attempt to stea
 
 ![](https://thumbs.gfycat.com/IdleSeveralCurlew-size_restricted.gif)
 
+- **Clones**
+
+If you are closest to another player getting converted to a Skeleton, you are credited his death and are rewarded with a Clone. These can be used to run around controlling a fake you without the risk of damage. Being hit as the fake you will revert you back to yourself and you lose the clone. If the real you takes damage, you will be damaged. You can toggle clones with MMB.
+
+![](https://giant.gfycat.com/PlainBothCrow.gif)
+
 - **Speed Modifiers**
 
 If you are hit as a Runner, you will get a short duration of increased run speed. When you swing your crowbar as a killer, you will get a short slowdown. If you hit a player, the time of this is increased.
@@ -40,7 +46,7 @@ If you are hit as a Runner, you will get a short duration of increased run speed
 
 Suiciding as a Runner will convert you to a skeleton. Suiciding as a Skeleton will drop you into a pile of bones and rebuild shortly after at that position. Suiciding as a Skeleton while a pile of bones will respawn you at a normal spawnpoint and rebuild shortly after. The Killer can freely suicide and spawn as he wishes.
 
-
+***
 
 # The Abilities
 
