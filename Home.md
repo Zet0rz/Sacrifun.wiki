@@ -36,6 +36,7 @@ If you are hit as a Runner, you will get a short duration of increased run speed
 Suiciding as a Runner will convert you to a skeleton. Suiciding as a Skeleton will drop you into a pile of bones and rebuild shortly after at that position. Suiciding as a Skeleton while a pile of bones will respawn you at a normal spawnpoint and rebuild shortly after. The Killer can freely suicide and spawn as he wishes.
 
 
+
 ### The Abilities
 
 ![](http://i.imgur.com/g3qQQbX.png)
