@@ -1,6 +1,6 @@
 Sacrifun can, while seeming simple, be a bit complicated in how to properly play it. This page is here to give a short introduction to the different roles, and their abilities. It is meant to be as short as possible.
 
-_**TL;DR at the bottom**_
+_**[TL;DR at the bottom](https://github.com/Zet0rz/Sacrifun/wiki#tldr)**_
 
 # The Roles
 The game has 3 roles:
