@@ -2,7 +2,7 @@ Sacrifun can, while seeming simple, be a bit complicated in how to properly play
 
 _**TL;DR at the bottom**_
 
-### The Roles
+# The Roles
 The game has 3 roles:
 - Runners
 
@@ -16,7 +16,7 @@ _Kill Runners. If you can kill the last one before the second-to-last fully conv
 
 _Dead Runners. Can not directly interact with other players, but can bodyblock them or use props. Can be killed but will rebuild shortly after._
 
-### The Mechanics
+# The Mechanics
 ![](http://i.imgur.com/eLbPNmb.png)
 - **Sensing**
 
