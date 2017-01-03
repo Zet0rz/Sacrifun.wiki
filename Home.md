@@ -37,7 +37,7 @@ Suiciding as a Runner will convert you to a skeleton. Suiciding as a Skeleton wi
 
 
 
-### The Abilities
+# The Abilities
 
 ![](http://i.imgur.com/g3qQQbX.png)
 - **Push**
