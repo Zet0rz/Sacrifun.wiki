@@ -32,6 +32,8 @@ When holding Shift and Alt, running close to another Runner will attempt to stea
 
 ![](https://thumbs.gfycat.com/IdleSeveralCurlew-size_restricted.gif)
 
+![](http://i.imgur.com/VbhVgk2.png)
+
 - **Clones**
 
 If you are closest to another player getting converted to a Skeleton, you are credited his death and are rewarded with a Clone. These can be used to run around controlling a fake you without the risk of damage. Being hit as the fake you will revert you back to yourself and you lose the clone. If the real you takes damage, you will be damaged. You can toggle clones with MMB.
@@ -79,3 +81,13 @@ Focuses your flashlight at your crosshairs in attempt to blind another player. T
 - **Healing**
 
 Bandages yourself to start recovering health. After 2 seconds of holding this, you will start to gain health. Any damage taken during this will cancel the healing. This makes loud noises. If stunned when healing, you will emit a loud scream. Used by holding Alt+RMB.
+
+***
+
+# The HUD
+
+![](http://i.imgur.com/5zDEKyz.png)
+
+The icon in the red box shows your role. If you are an injured (die from 1 more hit) Runner, this will be shown. The red bar is your health. The blue icon indicates when your next Sense Ping will occur. The green bar indicates how much time you have left in your current Clone. The number indicates how many clones you have.
+
+The right side of the HUD shows your abilities and what buttons to press to use them. They update as you hold either Shift or Alt.
