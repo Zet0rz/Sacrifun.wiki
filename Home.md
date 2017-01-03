@@ -24,6 +24,8 @@ This ability will when triggered highlight all other Runners to you, but at the 
 
 ![](https://fat.gfycat.com/IncredibleTatteredArcticfox.gif)
 
+***
+
 ![](https://giant.gfycat.com/IdleSeveralCurlew.gif)
 - **Health Stealing**
 
