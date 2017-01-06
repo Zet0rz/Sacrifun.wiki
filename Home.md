@@ -22,7 +22,7 @@ The game ends when only 1 Runner is left alive. This however only updates when a
 ![](http://i.imgur.com/eLbPNmb.png)
 - **Sensing**
 
-This ability will when triggered highlight all other Runners to you, but at the cost of highlighting yourself to the killer. It can't be turned off and will always trigger once every 60 seconds; however holding Shift and Alt you can speed up the ability to trigger once every 3 seconds. **This ability is very useful when running from the killer, as you can see where other Runners are so you can get to them**.
+This ability will when triggered highlight all other Runners to you, but at the cost of highlighting yourself to the killer. It can't be turned off and will always trigger once every 40 seconds; however holding Shift and Alt you can speed up the ability to trigger once every 3 seconds. **This ability is very useful when running from the killer, as you can see where other Runners are so you can get to them**.
 
 ![](https://fat.gfycat.com/IncredibleTatteredArcticfox.gif)
 
